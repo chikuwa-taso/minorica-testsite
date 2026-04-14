@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company — MINORICA</title>
+  <meta name="description" content="株式会社MINORICAの会社情報。代表・CTOのプロフィール、会社概要、東京・名古屋の拠点情報。">
+  <meta property="og:title" content="Company — MINORICA">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header header--scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <svg class="header__logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" fill="#00D26A"/>
+          <path d="M16 5 C8.5 8 6.5 15 9 21 C11 25.5 13.5 27 16 27 C18.5 27 21 25.5 23 21 C25.5 15 23.5 8 16 5Z" fill="#0D1F12"/>
+        </svg>
+        MINORICA
+      </a>
+      <nav class="header__nav">
+        <a href="technology.html">Technology</a>
+        <a href="company.html" style="color:var(--c-primary);">Company</a>
+        <a href="news/index.html">News</a>
+        <a href="contact.html">Contact</a>
+        <a href="en/company.html" class="header__lang">EN</a>
+      </nav>
+      <button class="header__toggle" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay">
+    <button class="nav-overlay__close" aria-label="閉じる">✕</button>
+    <a href="technology.html">Technology</a>
+    <a href="company.html">Company</a>
+    <a href="news/index.html">News</a>
+    <a href="contact.html">Contact</a>
+    <a href="en/company.html">EN</a>
+  </nav>
+
+  <!-- Page Hero -->
+  <div class="page-hero">
+    <div class="page-hero__deco" aria-hidden="true">
+      <svg viewBox="0 0 400 400" fill="none">
+        <circle cx="200" cy="200" r="195" fill="#00D26A"/>
+        <path d="M200 22 C125 55 95 135 115 225 C135 295 168 335 200 335 C232 335 265 295 285 225 C305 135 275 55 200 22Z" fill="#0D1F12"/>
+      </svg>
+    </div>
+    <div class="page-hero__inner">
+      <span class="label" data-fade>Company</span>
+      <h1 class="page-hero__en" data-fade data-delay="1">Company</h1>
+      <p class="page-hero__ja" data-fade data-delay="2">会社情報</p>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- Mission -->
+    <section class="mission">
+      <div class="mission__deco" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none">
+          <circle cx="200" cy="200" r="195" fill="#00D26A"/>
+          <path d="M200 22 C125 55 95 135 115 225 C135 295 168 335 200 335 C232 335 265 295 285 225 C305 135 275 55 200 22Z" fill="#0D1F12"/>
+        </svg>
+      </div>
+      <div class="container mission__inner">
+        <p class="mission__en" data-fade>
+          Empowering <span class="accent">agriculture</span>.<br>
+          Enhancing <span class="accent">plants</span>.
+        </p>
+        <p class="mission__ja" data-fade data-delay="1">植物強化技術を社会実装し、農業の収益性を根本から高める。それがMINORICAのミッションだ。</p>
+      </div>
+    </section>
+
+    <!-- Members -->
+    <section class="section">
+      <div class="container">
+        <span class="label" data-fade>Team</span>
+        <h2 class="section-title" data-fade data-delay="1">メンバー</h2>
+        <div class="members__grid">
+          <div class="member-card" data-fade data-delay="1">
+            <div class="member-card__photo" aria-hidden="true">
+              <svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                <circle cx="36" cy="30" r="16" fill="var(--c-border)"/>
+                <path d="M8 64 C8 48 64 48 64 64" fill="var(--c-border)"/>
+              </svg>
+            </div>
+            <div class="member-card__info">
+              <h3 class="member-card__name">平田 裕也</h3>
+              <p class="member-card__role">CEO / Representative Director</p>
+              <p class="member-card__bio">東京大学工学部首席卒業。在学中から農業技術の社会実装に関心を持ち、MINORICAを創業。経産省NEDOに採択され、植物強化技術の実用化を推進。農業とテクノロジーの交差点に立ち続ける。</p>
+            </div>
+          </div>
+          <div class="member-card" data-fade data-delay="2">
+            <div class="member-card__photo" aria-hidden="true">
+              <svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                <circle cx="36" cy="30" r="16" fill="var(--c-border)"/>
+                <path d="M8 64 C8 48 64 48 64 64" fill="var(--c-border)"/>
+              </svg>
+            </div>
+            <div class="member-card__info">
+              <h3 class="member-card__name">長浜 義典</h3>
+              <p class="member-card__role">CTO / Chief Technology Officer</p>
+              <p class="member-card__bio">九州大学農学部卒。植物強化技術の世界的先駆者として、数多くの研究成果を持つ。基礎研究から応用展開まで、技術の全工程を主導。農業現場の課題を深く理解したエンジニア視点で開発を牽引する。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Overview -->
+    <section class="section section--alt">
+      <div class="container">
+        <span class="label" data-fade>Overview</span>
+        <h2 class="section-title" data-fade data-delay="1">会社概要</h2>
+        <div class="company-table" data-fade data-delay="2">
+          <div class="company-row">
+            <span class="company-row__label">会社名</span>
+            <span>株式会社MINORICA</span>
+          </div>
+          <div class="company-row">
+            <span class="company-row__label">設立</span>
+            <span>2025年2月20日</span>
+          </div>
+          <div class="company-row">
+            <span class="company-row__label">代表取締役</span>
+            <span>平田 裕也</span>
+          </div>
+          <div class="company-row">
+            <span class="company-row__label">事業内容</span>
+            <span>植物強化技術の研究開発および社会実装</span>
+          </div>
+          <div class="company-row">
+            <span class="company-row__label">主な実績</span>
+            <span>1st Round採択 / J-StarX採択 / 経産省NEDO採択 / 文科省JST早暁プログラム採択 / SusHi Tech Tokyo 2026出展</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offices -->
+    <section class="section">
+      <div class="container">
+        <span class="label" data-fade>Locations</span>
+        <h2 class="section-title" data-fade data-delay="1">拠点</h2>
+        <div class="offices__grid">
+          <div class="office-card" data-fade data-delay="1">
+            <p class="office-card__region">Tokyo</p>
+            <p class="office-card__name">東京支部</p>
+            <p class="office-card__address">〒113-0033<br>東京都文京区本郷7丁目3-1<br>東大前 HiRAKU GATE</p>
+            <a href="https://maps.google.com/?q=東京都文京区本郷7丁目3-1" target="_blank" rel="noopener" class="office-card__link">Google マップ →</a>
+          </div>
+          <div class="office-card" data-fade data-delay="2">
+            <p class="office-card__region">Nagoya</p>
+            <p class="office-card__name">名古屋支部</p>
+            <p class="office-card__address">〒460-0001<br>愛知県名古屋市中区三の丸1丁目<br>STATION Ai</p>
+            <a href="https://maps.google.com/?q=STATION+Ai+名古屋" target="_blank" rel="noopener" class="office-card__link">Google マップ →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="cta-section__deco" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none">
+          <circle cx="200" cy="200" r="195" fill="#00D26A"/>
+          <path d="M200 22 C125 55 95 135 115 225 C135 295 168 335 200 335 C232 335 265 295 285 225 C305 135 275 55 200 22Z" fill="#0D1F12"/>
+        </svg>
+      </div>
+      <div class="container cta-section__inner">
+        <span class="label cta-section__label" data-fade>Contact</span>
+        <h2 class="cta-section__title" data-fade data-delay="1">まずは、ご相談ください。</h2>
+        <p class="cta-section__sub" data-fade data-delay="2">事業提携・取材・その他のお問い合わせを受け付けています。</p>
+        <a href="contact.html" class="btn btn--primary" data-fade data-delay="3">お問い合わせ →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <a href="index.html" class="footer__logo">
+          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#00D26A"/>
+            <path d="M16 5 C8.5 8 6.5 15 9 21 C11 25.5 13.5 27 16 27 C18.5 27 21 25.5 23 21 C25.5 15 23.5 8 16 5Z" fill="#0D1F12"/>
+          </svg>
+          MINORICA
+        </a>
+        <nav class="footer__nav">
+          <a href="technology.html">Technology</a>
+          <a href="company.html">Company</a>
+          <a href="news/index.html">News</a>
+          <a href="en/index.html">English</a>
+        </nav>
+        <a href="contact.html" class="footer__contact-link">Contact →</a>
+      </div>
+      <p class="footer__copy">© 2025 MINORICA Inc. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

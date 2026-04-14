@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company — MINORICA</title>
+  <meta name="description" content="About MINORICA — our team, mission, and company profile. Founded in 2025 by University of Tokyo graduates.">
+  <meta property="og:title" content="Company — MINORICA">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="header header--scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <svg class="header__logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" fill="#00D26A"/>
+          <path d="M16 5 C8.5 8 6.5 15 9 21 C11 25.5 13.5 27 16 27 C18.5 27 21 25.5 23 21 C25.5 15 23.5 8 16 5Z" fill="#0D1F12"/>
+        </svg>
+        MINORICA
+      </a>
+      <nav class="header__nav">
+        <a href="technology.html">Technology</a>
+        <a href="company.html" style="color:var(--c-primary);">Company</a>
+        <a href="news/index.html">News</a>
+        <a href="contact.html">Contact</a>
+        <a href="../company.html" class="header__lang">JP</a>
+      </nav>
+      <button class="header__toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="nav-overlay">
+    <button class="nav-overlay__close" aria-label="Close">✕</button>
+    <a href="technology.html">Technology</a>
+    <a href="company.html">Company</a>
+    <a href="news/index.html">News</a>
+    <a href="contact.html">Contact</a>
+    <a href="../company.html">JP</a>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero__deco" aria-hidden="true">
+      <svg viewBox="0 0 400 400" fill="none">
+        <circle cx="200" cy="200" r="195" fill="#00D26A"/>
+        <path d="M200 22 C125 55 95 135 115 225 C135 295 168 335 200 335 C232 335 265 295 285 225 C305 135 275 55 200 22Z" fill="#0D1F12"/>
+      </svg>
+    </div>
+    <div class="page-hero__inner">
+      <span class="label" data-fade>Company</span>
+      <h1 class="page-hero__en" data-fade data-delay="1">Company</h1>
+      <p class="page-hero__ja" style="font-family:var(--f-en);" data-fade data-delay="2">About MINORICA</p>
+    </div>
+  </div>
+
+  <main>
+
+    <section class="mission">
+      <div class="mission__deco" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none">
+          <circle cx="200" cy="200" r="195" fill="#00D26A"/>
+          <path d="M200 22 C125 55 95 135 115 225 C135 295 168 335 200 335 C232 335 265 295 285 225 C305 135 275 55 200 22Z" fill="#0D1F12"/>
+        </svg>
+      </div>
+      <div class="container mission__inner">
+        <p class="mission__en" data-fade>
+          Empowering <span class="accent">agriculture</span>.<br>
+          Enhancing <span class="accent">plants</span>.
+        </p>
+        <p class="mission__ja" style="font-family:var(--f-en);" data-fade data-delay="1">We implement plant enhancement technology to fundamentally improve the profitability of agriculture. That is MINORICA's mission.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="label" data-fade>Team</span>
+        <h2 class="section-title" data-fade data-delay="1">Our team</h2>
+        <div class="members__grid">
+          <div class="member-card" data-fade data-delay="1">
+            <div class="member-card__photo" aria-hidden="true">
+              <svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                <circle cx="36" cy="30" r="16" fill="var(--c-border)"/>
+                <path d="M8 64 C8 48 64 48 64 64" fill="var(--c-border)"/>
+              </svg>
+            </div>
+            <div class="member-card__info">
+              <h3 class="member-card__name">Yuya Hirata</h3>
+              <p class="member-card__role">CEO / Representative Director</p>
+              <p class="member-card__bio" style="font-family:var(--f-en);">Graduated top of class from the University of Tokyo, Faculty of Engineering. Founded MINORICA with a focus on commercializing plant enhancement technology. Selected by METI NEDO. Committed to standing at the intersection of agriculture and technology.</p>
+            </div>
+          </div>
+          <div class="member-card" data-fade data-delay="2">
+            <div class="member-card__photo" aria-hidden="true">
+              <svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+                <circle cx="36" cy="30" r="16" fill="var(--c-border)"/>
+                <path d="M8 64 C8 48 64 48 64 64" fill="var(--c-border)"/>
+              </svg>
+            </div>
+            <div class="member-card__info">
+              <h3 class="member-card__name">Yoshinori Nagahama</h3>
+              <p class="member-card__role">CTO / Chief Technology Officer</p>
+              <p class="member-card__bio" style="font-family:var(--f-en);">Graduated from Kyushu University, Faculty of Agriculture. A global pioneer in plant enhancement technology with extensive research achievements. Leads the full development cycle from basic research to applied deployment, guided by deep knowledge of agricultural realities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <span class="label" data-fade>Overview</span>
+        <h2 class="section-title" data-fade data-delay="1">Company profile</h2>
+        <div class="company-table" data-fade data-delay="2">
+          <div class="company-row">
+            <span class="company-row__label">Company name</span>
+            <span>MINORICA Inc.</span>
+          </div>
+          <div class="company-row">
+            <span class="company-row__label">Founded</span>
+            <span>February 20, 2025</span>
+          </div>
+          <div class="company-row">
+            <span class="company-row__label">Representative</span>
+            <span>Yuya Hirata</span>
+          </div>
+          <div class="company-row">
+            <span class="company-row__label">Business</span>
+            <span>Research, development, and implementation of plant enhancement technology</span>
+          </div>
+          <div class="company-row">
+            <span class="company-row__label">Key programs</span>
+            <span>1st Round / J-StarX / METI NEDO / JST Sōgyō Program / SusHi Tech Tokyo 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="label" data-fade>Locations</span>
+        <h2 class="section-title" data-fade data-delay="1">Our offices</h2>
+        <div class="offices__grid">
+          <div class="office-card" data-fade data-delay="1">
+            <p class="office-card__region">Tokyo</p>
+            <p class="office-card__name">Tokyo Office</p>
+            <p class="office-card__address">HiRAKU GATE<br>7-3-1 Hongo, Bunkyo-ku<br>Tokyo 113-0033, Japan</p>
+            <a href="https://maps.google.com/?q=HiRAKU+GATE+Tokyo+University" target="_blank" rel="noopener" class="office-card__link">View on Google Maps →</a>
+          </div>
+          <div class="office-card" data-fade data-delay="2">
+            <p class="office-card__region">Nagoya</p>
+            <p class="office-card__name">Nagoya Office</p>
+            <p class="office-card__address">STATION Ai<br>Sannomaru 1-chome<br>Naka-ku, Nagoya 460-0001, Japan</p>
+            <a href="https://maps.google.com/?q=STATION+Ai+Nagoya" target="_blank" rel="noopener" class="office-card__link">View on Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="cta-section__deco" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none">
+          <circle cx="200" cy="200" r="195" fill="#00D26A"/>
+          <path d="M200 22 C125 55 95 135 115 225 C135 295 168 335 200 335 C232 335 265 295 285 225 C305 135 275 55 200 22Z" fill="#0D1F12"/>
+        </svg>
+      </div>
+      <div class="container cta-section__inner">
+        <span class="label cta-section__label" data-fade>Contact</span>
+        <h2 class="cta-section__title" style="font-family:var(--f-en);" data-fade data-delay="1">Let's start a conversation.</h2>
+        <p class="cta-section__sub" style="font-family:var(--f-en);" data-fade data-delay="2">We welcome inquiries about partnerships, press, and research collaboration.</p>
+        <a href="contact.html" class="btn btn--primary" data-fade data-delay="3">Get in touch →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <a href="index.html" class="footer__logo">
+          <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#00D26A"/>
+            <path d="M16 5 C8.5 8 6.5 15 9 21 C11 25.5 13.5 27 16 27 C18.5 27 21 25.5 23 21 C25.5 15 23.5 8 16 5Z" fill="#0D1F12"/>
+          </svg>
+          MINORICA
+        </a>
+        <nav class="footer__nav">
+          <a href="technology.html">Technology</a>
+          <a href="company.html">Company</a>
+          <a href="news/index.html">News</a>
+          <a href="../index.html">日本語</a>
+        </nav>
+        <a href="contact.html" class="footer__contact-link">Contact →</a>
+      </div>
+      <p class="footer__copy">© 2025 MINORICA Inc. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
